@@ -1,8 +1,0 @@
-Tampilkan PNG di layar lain atau cetak dengan margin putih utuh. Buka tab Scan QR, pilih Pindai dengan Kamera, lalu izinkan kamera. Aplikasi juga menerima barcode Code 128 / Code 39 dengan ID fasilitas. Pilihan manual menerima ID atau nama lengkap tanpa membedakan kapital.
-taman-kota
-museum-sang-nila
-jembatan-siak
-perpustakaan-soeman
-masjid-annur
-
-Aktifkan opsi Notifikasi hasil scan sebelum memindai untuk menguji notifikasi dan pintasan ke detail. Izin notifikasi dan kamera bersifat terpisah. Input tidak valid tidak menambah riwayat.
