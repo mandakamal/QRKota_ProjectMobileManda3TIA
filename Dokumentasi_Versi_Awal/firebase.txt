@@ -1,0 +1,3 @@
+i  Running script: python firebase-test.py
+PASS: owner write/read/delete, cross-account read/write denied, invalid key denied
++  Script exited successfully (code 0)

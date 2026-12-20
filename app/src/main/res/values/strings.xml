@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">QRKota Pekanbaru</string>
+    <string name="tagline">Scan, Jelajahi, Kenali Kotamu.</string>
+<string name="greeting">Selamat Datang, %1$s</string>
+</resources>

@@ -1,0 +1,27 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "facility_suggestions": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        "$suggestionId": {
+          ".write": "auth != null && auth.uid === $uid && newData.exists()",
+          ".validate": "newData.hasChildren(['name','location','createdAt'])",
+          "name": {
+            ".validate": "newData.isString() && newData.val().length >= 2 && newData.val().length <= 100"
+          },
+          "location": {
+            ".validate": "newData.isString() && newData.val().length >= 3 && newData.val().length <= 200"
+          },
+          "createdAt": {
+            ".validate": "newData.isNumber() && newData.val() <= now"
+          },
+          "$other": {
+            ".validate": false
+          }
+        }
+      }
+    }
+  }
+}

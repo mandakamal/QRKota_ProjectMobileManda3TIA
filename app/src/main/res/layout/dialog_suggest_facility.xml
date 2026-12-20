@@ -1,0 +1,13 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="false">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:id="@+id/tvSuggestionInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/gray" android:textSize="14sp" android:text="Usulkan tempat publik di Pekanbaru yang belum tersedia." android:lineSpacingExtra="2dp"/>
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:hint="Nama fasilitas" style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox" app:counterEnabled="true" app:counterMaxLength="100">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etSuggestionName" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textCapWords" android:singleLine="true" android:maxLength="100"/>
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:hint="Alamat atau lokasi" style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox" app:counterEnabled="true" app:counterMaxLength="200">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etSuggestionLocation" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textCapSentences|textMultiLine" android:minLines="2" android:maxLines="3" android:maxLength="200"/>
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Isi informasi tempat publik saja. Jangan masukkan nomor telepon, kata sandi, atau alamat pribadi." android:textColor="@color/gray" android:textSize="12sp"/>
+    </LinearLayout>
+</ScrollView>

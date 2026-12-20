@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ice_blue">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <ImageView
+            android:layout_width="68dp"
+            android:layout_height="68dp"
+            android:layout_gravity="center_horizontal"
+            android:contentDescription="@string/txt_logo_qrkota"
+            android:src="@drawable/logo_qrkota" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/txt_panduan_qrkota_pekanbaru"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:textColor="@color/navy" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="1. Cari tempat berdasarkan nama atau kebutuhan.\n\n2. Pilih kategori atau buka katalog fasilitas.\n\n3. Buka detail untuk melihat lokasi dan menyimpan favorit.\n\n4. Pindai QR fasilitas atau masukkan kode manual. Hasilnya tersimpan di riwayat."
+            android:textSize="15sp"
+            android:lineSpacingExtra="5dp"
+            android:textColor="@color/navy" />
+
+    </LinearLayout>
+
+</ScrollView>

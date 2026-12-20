@@ -1,0 +1,33 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/ice_blue">
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/detailToolbar" android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize" android:background="@color/baby_blue"
+        app:title="Detail Fasilitas" app:titleTextColor="@color/navy"
+        app:navigationIcon="@drawable/ic_back" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+            <com.google.android.material.imageview.ShapeableImageView android:id="@+id/imgDetail" android:layout_width="match_parent" android:layout_height="200dp" app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.QRKota.Image" android:scaleType="centerCrop" android:background="@color/baby_blue" android:contentDescription="@string/txt_foto_fasilitas" />
+            <TextView android:id="@+id/tvPhotoCredit" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="32dp" android:gravity="center_vertical" android:layout_marginTop="2dp" android:textSize="11sp" android:textColor="@color/blue_strong" android:visibility="gone"/>
+            <TextView android:id="@+id/tvDetailName" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:textColor="@color/navy" android:textSize="23sp" android:textStyle="bold" />
+            <TextView android:id="@+id/tvDetailCategory" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textColor="@color/pink_strong" android:textSize="13sp" />
+            <TextView android:id="@+id/tvDetailDescription" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textColor="@color/navy" android:textSize="14sp" />
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" app:cardBackgroundColor="@color/white" app:cardCornerRadius="14dp" app:cardElevation="1dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="14dp">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/txt_alamat" android:textColor="@color/navy" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvDetailAddress" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:textColor="@color/gray" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/txt_jam_operasional" android:textColor="@color/navy" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvDetailHours" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:textColor="@color/gray" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/txt_fasilitas" android:textColor="@color/navy" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvDetailFacilities" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/gray" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:orientation="horizontal">
+                <Button android:id="@+id/btnDetailMap" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_marginEnd="6dp" android:text="@string/txt_lihat_lokasi" android:textAllCaps="false" android:backgroundTint="@color/baby_blue" android:textColor="@color/navy" />
+                <Button android:id="@+id/btnDetailFavorite" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_marginStart="6dp" android:text="@string/txt_simpan" android:textAllCaps="false" android:backgroundTint="@color/soft_pink" android:textColor="@color/navy" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,9 @@
+
+com.qrkota.pekanbaru.FlowTest:.
+com.qrkota.pekanbaru.RoomTest:.
+
+Time: 25.742
+
+OK (2 tests)
+
+

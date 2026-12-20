@@ -1,0 +1,8 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp" android:background="@color/ice_blue">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tempat tersimpan" android:textColor="@color/navy" android:textSize="23sp" android:textStyle="bold"/>
+    <TextView android:id="@+id/tvFavoriteCount" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:layout_marginBottom="16dp" android:text="Simpan tempat yang ingin kamu kunjungi." android:textColor="@color/gray" android:textSize="14sp"/>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvFavorites" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:clipToPadding="false" android:paddingBottom="8dp"/>
+    <TextView android:id="@+id/tvEmptyFavorites" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:padding="20dp"
+         android:text="Belum ada favorit. Buka detail fasilitas lalu pilih Simpan Favorit." android:textColor="@color/gray" android:textSize="15sp" android:visibility="gone"/>
+</LinearLayout>

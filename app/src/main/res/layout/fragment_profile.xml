@@ -1,0 +1,54 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/ice_blue" android:fillViewport="true" android:scrollbars="none">
+ <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+   <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="126dp" android:orientation="horizontal" android:gravity="center_vertical" android:padding="20dp" android:background="@drawable/bg_hero">
+     <ImageView android:layout_width="76dp" android:layout_height="76dp" android:background="@drawable/bg_avatar" android:padding="17dp" android:src="@drawable/ic_profile" android:contentDescription="@string/txt_foto_profil"/>
+     <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:paddingStart="18dp">
+       <TextView android:id="@+id/tvProfileName" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/txt_pengguna" android:textColor="@color/white" android:textSize="24sp" android:textStyle="bold"/>
+       <TextView android:id="@+id/tvProfileEmail" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Profil di perangkat ini" android:textColor="#EAF4FF" android:textSize="13sp"/>
+     </LinearLayout>
+   </LinearLayout>
+   <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="Aktivitas saya" android:textSize="18sp" android:textStyle="bold" android:textColor="@color/navy"/>
+   <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" app:cardBackgroundColor="@color/white" app:cardCornerRadius="18dp" app:cardElevation="1dp" app:strokeColor="@color/line" app:strokeWidth="1dp"><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+   <LinearLayout android:id="@+id/btnProfileHistory" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="76dp" android:gravity="center_vertical" android:orientation="horizontal" android:padding="12dp" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true">
+     <ImageView android:layout_width="48dp" android:layout_height="48dp" android:background="@drawable/bg_icon_blue" android:padding="9dp" android:src="@drawable/ic_history" android:importantForAccessibility="no"/>
+     <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp" android:paddingEnd="6dp">
+       <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Riwayat scan" android:textSize="16sp" android:textStyle="bold" android:textColor="@color/navy"/>
+       <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Kode yang pernah dipindai" android:textSize="12sp" android:textColor="@color/gray" android:layout_marginTop="3dp"/>
+     </LinearLayout><TextView android:id="@+id/tvHistoryCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:paddingStart="5dp" android:paddingEnd="6dp" android:textSize="14sp" android:textColor="@color/blue_strong" android:textStyle="bold"/>
+     <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_chevron" android:importantForAccessibility="no"/>
+   </LinearLayout>
+   <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="72dp" android:layout_marginEnd="12dp" android:background="@color/line"/>
+   <LinearLayout android:id="@+id/btnProfileFavorites" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="76dp" android:gravity="center_vertical" android:orientation="horizontal" android:padding="12dp" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true">
+     <ImageView android:layout_width="48dp" android:layout_height="48dp" android:background="@drawable/bg_icon_pink" android:padding="9dp" android:src="@drawable/ic_favorite" android:importantForAccessibility="no"/>
+     <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp" android:paddingEnd="6dp">
+       <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Fasilitas favorit" android:textSize="16sp" android:textStyle="bold" android:textColor="@color/navy"/>
+       <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tempat pilihanmu" android:textSize="12sp" android:textColor="@color/gray" android:layout_marginTop="3dp"/>
+     </LinearLayout><TextView android:id="@+id/tvSavedCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:paddingStart="5dp" android:paddingEnd="6dp" android:textSize="14sp" android:textColor="@color/blue_strong" android:textStyle="bold"/>
+     <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_chevron" android:importantForAccessibility="no"/>
+   </LinearLayout>
+   </LinearLayout></com.google.android.material.card.MaterialCardView>
+   <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22dp" android:text="Bantuan &amp; kontribusi" android:textSize="18sp" android:textStyle="bold" android:textColor="@color/navy"/>
+   <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" app:cardBackgroundColor="@color/white" app:cardCornerRadius="18dp" app:cardElevation="1dp" app:strokeColor="@color/line" app:strokeWidth="1dp"><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+   <LinearLayout android:id="@+id/btnSuggestFacility" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="76dp" android:gravity="center_vertical" android:orientation="horizontal" android:padding="12dp" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true">
+     <ImageView android:layout_width="48dp" android:layout_height="48dp" android:background="@drawable/bg_icon_blue" android:padding="9dp" android:src="@drawable/ic_add_place" android:importantForAccessibility="no"/>
+     <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp" android:paddingEnd="6dp">
+       <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Usulkan fasilitas" android:textSize="16sp" android:textStyle="bold" android:textColor="@color/navy"/>
+       <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/tvSuggestionStatus" android:text="Sarankan tempat yang belum tercantum" android:textSize="12sp" android:textColor="@color/gray" android:layout_marginTop="3dp"/>
+     </LinearLayout>
+     <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_chevron" android:importantForAccessibility="no"/>
+   </LinearLayout>
+   <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="72dp" android:layout_marginEnd="12dp" android:background="@color/line"/>
+   <LinearLayout android:id="@+id/btnProfileHelp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="76dp" android:gravity="center_vertical" android:orientation="horizontal" android:padding="12dp" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true">
+     <ImageView android:layout_width="48dp" android:layout_height="48dp" android:background="@drawable/bg_icon_blue" android:padding="9dp" android:src="@drawable/ic_help" android:importantForAccessibility="no"/>
+     <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:paddingStart="12dp" android:paddingEnd="6dp">
+       <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Panduan penggunaan" android:textSize="16sp" android:textStyle="bold" android:textColor="@color/navy"/>
+       <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Pelajari cara menggunakan aplikasi" android:textSize="12sp" android:textColor="@color/gray" android:layout_marginTop="3dp"/>
+     </LinearLayout>
+     <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_chevron" android:importantForAccessibility="no"/>
+   </LinearLayout>
+   </LinearLayout></com.google.android.material.card.MaterialCardView>
+   <com.google.android.material.button.MaterialButton android:id="@+id/btnLogout" style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="54dp" android:layout_marginTop="22dp" android:text="Keluar dari profil" android:textAllCaps="false" android:textColor="@color/logout_text" android:letterSpacing="0" app:strokeColor="@color/soft_pink" app:strokeWidth="1dp" app:cornerRadius="16dp"/>
+   <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:gravity="center" android:text="QRKota Pekanbaru • Versi 1.2" android:textColor="@color/gray" android:textSize="12sp"/>
+ </LinearLayout>
+</ScrollView>

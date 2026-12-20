@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Izin internet untuk WebView dan gambar online -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
+    <application android:icon="@drawable/logo_qrkota"
+        android:allowBackup="false"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.QRKota">
+        <!-- Halaman tutorial -->
+        <activity
+            android:name=".TutorialActivity"
+            android:exported="false" />
+
+        <!-- Halaman peta -->
+        <activity
+            android:name=".MapWebViewActivity"
+            android:exported="false" />
+
+        <!-- Halaman detail fasilitas -->
+        <activity
+            android:name=".FacilityDetailActivity"
+            android:exported="false" />
+
+        <!-- Pertemuan 10: TabLayout dan RecyclerView -->
+        <activity
+            android:name=".pertemuan_10.TenthActivity"
+            android:exported="false" />
+
+        <!-- Halaman utama -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <!-- Halaman login -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Halaman pertama saat aplikasi dijalankan -->
+        <activity
+            android:name=".SplashScreenActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+    </application>
+
+</manifest>

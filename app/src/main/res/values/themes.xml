@@ -1,0 +1,19 @@
+<resources>
+    <style name="Theme.QRKota" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/blue_strong</item>
+        <item name="colorPrimaryVariant">@color/navy</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/soft_pink</item>
+        <item name="colorOnSecondary">@color/navy</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:statusBarColor">@color/baby_blue</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@color/ice_blue</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="ShapeAppearanceOverlay.QRKota.Image" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+</resources>
